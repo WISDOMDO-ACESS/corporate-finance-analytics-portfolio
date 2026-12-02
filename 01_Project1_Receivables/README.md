@@ -3,9 +3,9 @@
 ![Executive Overview](screenshots/01_executive_overview.png)
 
 ## 1. Executive Summary & Business Problem
-Multinational and regional finance teams managing receivables across multiple currencies (`GHS`, `NGN`, `KES`, `ZAR`, `GBP`, `USD`) often struggle with distorted Days Sales Outstanding (DSO), unmonitored credit-limit breaches, and collection teams chasing customers over internal billing disputes rather than true payment delinquency.
+Multinational and regional finance teams managing receivables across multiple currencies (`GHS`, `NGN`, `KES`, `GBP`, `USD`) often struggle with distorted Days Sales Outstanding (DSO), unmonitored credit-limit breaches, and collection teams chasing customers over internal billing disputes rather than true payment delinquency.
 
-This end-to-end Corporate Finance & Treasury solution models multi-currency B2B receivables across regional entities (**Ghana, Nigeria, Kenya, South Africa, the United Kingdom, and the United States**) as of the **November 30, 2026** cut-off date—delivering automated ERP sub-ledger audit controls, dispute root-cause isolation, tiered bad-debt provisioning, and prioritized Monday-morning collector workflows.
+This end-to-end Corporate Finance & Treasury solution models multi-currency B2B receivables across regional entities (**Ghana, Nigeria, Kenya, the United Kingdom, and the United States**) as of the **November 30, 2026** cut-off date—delivering automated ERP sub-ledger audit controls, dispute root-cause isolation, tiered bad-debt provisioning, and prioritized Monday-morning collector workflows.
 
 ---
 
