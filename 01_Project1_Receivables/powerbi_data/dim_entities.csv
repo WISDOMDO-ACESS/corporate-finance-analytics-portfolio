@@ -1,0 +1,6 @@
+entity_id,entity_name,country,region,functional_currency,target_dso_days
+ENT-GH,Nexus West Africa Ltd,Ghana,Sub-Saharan Africa,GHS,35
+ENT-NG,Nexus Nigeria Operations,Nigeria,Sub-Saharan Africa,NGN,40
+ENT-KE,Nexus East Africa Hub,Kenya,Sub-Saharan Africa,KES,35
+ENT-UK,Nexus UK Enterprise,United Kingdom,Europe,GBP,30
+ENT-US,Nexus North America Inc,United States,North America,USD,30

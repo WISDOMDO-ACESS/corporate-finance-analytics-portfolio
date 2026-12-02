@@ -1,0 +1,9 @@
+customer_id,customer_name,entity_id,customer_segment,credit_rating,credit_limit_usd,payment_terms_days
+CUST-01,Volta Logistics Group,ENT-GH,Enterprise,B,25000.0,30
+CUST-02,Accra Metro Retail,ENT-GH,Distributor,C,12000.0,15
+CUST-03,Lagos Harbour Freight,ENT-NG,Enterprise,B,40000.0,45
+CUST-04,Abuja Federal Supply,ENT-NG,Government,A,50000.0,60
+CUST-05,Nairobi Fresh Mart,ENT-KE,Mid-Market,B,18000.0,30
+CUST-06,Thames Industrial Plc,ENT-UK,Enterprise,A,60000.0,30
+CUST-07,Midlands Manufacturing,ENT-UK,Mid-Market,C,15000.0,30
+CUST-08,Apex Healthcare Corp,ENT-US,Enterprise,A,75000.0,45

@@ -1,0 +1,16 @@
+invoice_id,country,customer_name,erp_status,billed_usd,total_paid_usd,net_balance_usd,audit_status
+INV-1001,Ghana,Volta Logistics Group,Paid,10000.0,10000.0,0.0,Clean
+INV-1002,Ghana,Volta Logistics Group,Partial,18000.0,8000.0,10000.0,Clean
+INV-1003,Ghana,Accra Metro Retail,Open,14000.0,0,14000.0,Clean
+INV-1004,Nigeria,Lagos Harbour Freight,Open,20000.0,0,20000.0,Clean
+INV-1005,Nigeria,Lagos Harbour Freight,Partial,25000.0,13000.0,12000.0,Clean
+INV-1006,Nigeria,Abuja Federal Supply,Open,30000.0,0,30000.0,Clean
+INV-1007,Kenya,Nairobi Fresh Mart,Open,12000.0,0,12000.0,Clean
+INV-1008,Kenya,Nairobi Fresh Mart,Open,8000.0,0,8000.0,Clean
+INV-1009,United Kingdom,Thames Industrial Plc,Paid,25600.0,25600.0,0.0,Clean
+INV-1010,United Kingdom,Midlands Manufacturing,Open,17920.0,0,17920.0,Clean
+INV-1011,United States,Apex Healthcare Corp,Open,35000.0,0,35000.0,Clean
+INV-1012,United States,Apex Healthcare Corp,Partial,15000.0,10000.0,5000.0,Clean
+INV-1013,Ghana,Accra Metro Retail,Paid,4000.0,2000.0,2000.0,Exception: Marked Paid with Open Balance
+INV-1014,United Kingdom,Thames Industrial Plc,Open,6400.0,6400.0,0.0,Exception: Fully Paid but Marked Open/Partial
+INV-1015,United States,Apex Healthcare Corp,Paid,6000.0,6500.0,-500.0,Exception: Overpayment / Unapplied Credit
